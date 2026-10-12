@@ -14,6 +14,7 @@ UPM パッケージ `net.reiga7953.visual-node-editor` として配布してい�
 - **フラグで分岐する**: Blackboard のパラメータと Event ノードの条件（`Affection >= 3` など）、条件を満たしたら自動で進む Event
 - **ノードにいる間の処理を C# で書く**: State・Scene ノードに `NodeBehaviour`（`OnEnter` / `OnUpdate` / `OnFixedUpdate` / `OnExit`）を付ける
 - **セーブ・ロード**: 今いるノードとパラメータをスロットに保存し、「続きから」で再開する
+- **スネーク・パズルを作る**: ひな形（グラフ・シーン・書き換えてよいゲームのスクリプト）を作る Snake Starter・Sliding Puzzle Starter。パネルの出し分け・スコアの表示・キーでのポーズはコード無しのコンポーネントで
 - **ADV を作る**: Yarn Spinner の会話をグラフの流れの中に置く Dialogue ノードと、ひな形を作る ADV Starter（任意の連携）
 - **Play 中に確かめる**: 実行中のノードの強調、今いる場所と起こせる操作を出す「Now running」パネル、実行中のパラメータの値
 - **AI エージェントから組み立てる**: エディタの中で MCP サーバーを動かし、Claude Code などからグラフを読み書き・検証できる（任意）
@@ -38,6 +39,8 @@ UPM パッケージ `net.reiga7953.visual-node-editor` として配布してい�
 | [[コンテナ]] | 入れ子のグラフ（サブグラフ）と出口 |
 | [[パラメータと条件付き遷移]] | Blackboard、Event の条件、自動遷移 |
 | [[セーブとロード]] | スロットへの保存と再開 |
+| [[画面と入力を繋ぐ]] | ノードにいる間だけパネルを出す・パラメータを文字で出す・キーでイベントを送る |
+| [[スネークとパズル]] | スネークゲームとスライドパズルのひな形（ゲームの Starter） |
 | [[ADV と Yarn Spinner]] | Dialogue ノード、Yarn Graph Bridge、変数の共有、ADV Starter |
 | [[Play 中のデバッグ]] | 実行中のノードの強調、Now running パネル |
 | [[問題の表示（検証）]] | グラフの検証ルールと、ワンクリックで直すボタン |
