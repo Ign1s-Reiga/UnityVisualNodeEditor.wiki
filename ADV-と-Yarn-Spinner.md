@@ -9,16 +9,22 @@ ADV（ノベル・アドベンチャー）では、会話の中身を [Yarn Spin
 ## 始め方（ADV Starter）
 
 1. Yarn Spinner for Unity 3.x を入れる
-2. `Assets > Create > Visual Node Editor > ADV Starter` で、選んでいるフォルダにひな形を作る
-   - グラフ `ADV.asset`
+2. `Assets > Create > Visual Node Editor > ADV Starter` で、選んでいるフォルダにひな形を作る（0.14.0 から、シーンも作る）
+   - グラフ `ADV.asset`（Scene ノードには下の 2 つのシーンが入っている）
    - Yarn スクリプト `ADV.yarn`（Chapter1 / Chapter2 / GoodEnd / NormalEnd。Chapter1 の選択肢で `$Affection` を増やす）
-   - Yarn プロジェクト `ADV.yarnproject`（そのフォルダ・親のフォルダに無ければ）
-3. Title と Story のシーンを作り、グラフの Scene ノードに入れる（検証の警告と Pick Scene… / Create Scene… のボタンで案内される）
-4. Story のシーン: `GameObject > Yarn Spinner > Dialogue System` を置き、その Dialogue Runner の Yarn Project に作ったプロジェクトを入れ、
-   同じ GameObject に `Add Component > Visual Node Editor > Yarn Graph Bridge` を足す。
-   Yarn の変数を Blackboard と共有する Graph Variable Storage も自動で設定される。セーブ用に Auto Save Slot（例: `auto`）を入れてもよい
-5. Title のシーン: ボタンに Graph Event Button を付け、「はじめから」は Raise `NewGame`、「続きから」は Load（スロット `auto`）
-6. グラフのツールバーの Play で動かす
+   - Yarn プロジェクト `ADV.yarnproject`（そのフォルダ・親のフォルダに無ければ。あれば、一番近く、ひな形のノードを含むものを使う）
+   - `ADV Title.unity`: 「New Game」（Raise `NewGame`）と「Continue」（スロット `auto` から Load。セーブが無いうちは押せない）のボタン、このグラフの Graph Runner
+   - `ADV Story.unity`: Yarn Spinner の Dialogue System（Yarn プロジェクト・Yarn Graph Bridge（オートセーブ `auto`）・Yarn の変数を Blackboard と共有する Graph Variable Storage 入り）
+3. グラフのツールバーの **Play** を押す（シーンを Build Settings に入れ、Title を先頭に置くかを尋ねてから Play に入る）
+
+最初に Unity が「TMP Essential Resources」の読み込みを尋ねたら、読み込む（Yarn Spinner の会話の表示は TextMesh Pro を使う）。
+
+未保存の無題のシーンが開いている・Play 中は、Unity が追加でシーンを作れないので、シーン無しで作るかを尋ねる（シーン無しなら、Scene ノードのシーンは
+問題一覧の Pick Scene… / Create Scene… のボタンで入れる）。
+
+自分のシーンで組むときは、`GameObject > Yarn Spinner > Dialogue System` を置き、その Dialogue Runner の Yarn Project を入れ、同じ GameObject に
+`Add Component > Visual Node Editor > Yarn Graph Bridge` を足す（Graph Variable Storage も自動で設定され、プレハブの In Memory Variable Storage は外れる）。
+タイトルのボタンには Graph Event Button を付ける。
 
 ひな形のグラフ:
 
