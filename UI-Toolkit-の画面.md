@@ -45,6 +45,7 @@ State・Scene・Container ノードのインスペクタの **Screen**:
   前からある Graph Runner に付いていなければ、付けるか尋ねる
 
 `GraphNodePanel` は、1 つの画面の中で一部だけを出し分けるときに使う（画面ごと替えるならノードの画面）。
+0.16 の Scene ノードの Create Screen… で作った画面は、シーンの `UI`（UIDocument）に残って出る。ノードに移すには、その UXML をノードの **Screen** に入れ、シーンの `UI` を消す（残すと、Graph Screen Host の画面と 2 枚重なる）。
 
 ## UI Toolkit 版の Starter
 
