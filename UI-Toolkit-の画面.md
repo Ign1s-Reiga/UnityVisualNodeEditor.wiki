@@ -19,6 +19,7 @@ UI Builder の Library（Project の Custom Controls）にある。画面にド�
 
 `GraphParameterLabel`:
 - `parameter`（パラメータ名）、`format`（既定 `{0}`）。`text` はゲームが始まる前に出しておく文字
+- 書式は訳せない。翻訳するゲームでは、Label の text に Localized String のバインディングを足し、その中に値を入れる（[[翻訳と Unity Localization]]）
 
 `GraphNodePanel`:
 - `node`: ノードの場所。ノードのタイトルを `/` で並べる（`Paused`、`Round/Paused`）。コンテナを指せば、中のどこにいても出る

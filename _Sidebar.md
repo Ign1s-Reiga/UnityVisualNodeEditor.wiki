@@ -23,6 +23,7 @@
 
 **連携**
 - [[ADV と Yarn Spinner]]
+- [[翻訳と Unity Localization]]
 - [[MCP サーバー]]
 
 **開発**

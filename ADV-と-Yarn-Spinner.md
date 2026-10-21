@@ -99,6 +99,7 @@ Yarn はノードの途中から再開できないので、会話の途中でセ
 ## Yarn Spinner とゲーム側に任せるもの
 
 既読管理・バックログ・オート / スキップ・立ち絵などは、Yarn Spinner の Presenter とゲーム側で行う。
+会話の翻訳は Yarn Spinner と Unity Localization で行う（[[翻訳と Unity Localization]]）。
 
 ## 検証
 

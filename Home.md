@@ -18,6 +18,7 @@ UPM パッケージ `net.reiga7953.visual-node-editor` として配布してい�
 - **スネーク・パズルを作る**: ひな形（グラフ・シーン・書き換えてよいゲームのスクリプト）を作る Snake Starter・Sliding Puzzle Starter。パネルの出し分け・スコアの表示・キーでのポーズはコード無しのコンポーネントで
 - **2D アクションを作る**: ゴール・トゲ・コインは Graph Trigger 2D、敵・ボスは Graph Destroy Trigger、制限時間は Timer、チェックポイントは Graph Spawn Point 2D、やり直しは Scene ノードの Reload（コード無し）
 - **ADV を作る**: Yarn Spinner の会話をグラフの流れの中に置く Dialogue ノードと、ひな形を作る ADV Starter（任意の連携）
+- **翻訳する**: Unity Localization の訳した文字列の中にパラメータの値を出す Graph Parameters（任意の連携）。会話は Yarn Spinner の翻訳で
 - **Play 中に確かめる**: 実行中のノードの強調、今いる場所と起こせる操作を出す「Now running」パネル、実行中のパラメータの値
 - **AI エージェントから組み立てる**: エディタの中で MCP サーバーを動かし、Claude Code などからグラフを読み書き・検証できる（任意）
 
@@ -27,6 +28,7 @@ UPM パッケージ `net.reiga7953.visual-node-editor` として配布してい�
 
 - Unity 6（6000.0 以降）。CI では 6000.0 / 6000.3 / 6000.4 / 6000.5 でコンパイルを確かめている
 - Yarn Spinner 連携を使う場合は Yarn Spinner for Unity 3.x（任意。入れていなければ連携部分はコンパイルされない）
+- 翻訳の連携を使う場合は Unity Localization 1.5 以上（任意。同じく入れていなければコンパイルされない）
 
 ## ページ
 
@@ -46,6 +48,7 @@ UPM パッケージ `net.reiga7953.visual-node-editor` として配布してい�
 | [[スネークとパズル]] | スネークゲームとスライドパズルのひな形（ゲームの Starter） |
 | [[2D アクション]] | ゴール・トゲ・コイン（Graph Trigger 2D）、敵・ボス（Graph Destroy Trigger）、制限時間（Timer）、チェックポイント（Graph Spawn Point 2D）、やり直し（Scene ノードの Reload） |
 | [[ADV と Yarn Spinner]] | Dialogue ノード、Yarn Graph Bridge、変数の共有、ADV Starter |
+| [[翻訳と Unity Localization]] | パラメータの値を訳した文字列に出す（Graph Parameters）、会話の翻訳、訳さない名前 |
 | [[Play 中のデバッグ]] | 実行中のノードの強調、Now running パネル |
 | [[問題の表示（検証）]] | グラフの検証ルールと、ワンクリックで直すボタン |
 | [[MCP サーバー]] | AI エージェントからグラフを読み書きする |
