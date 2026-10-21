@@ -34,12 +34,12 @@ Claude Code などの AI エージェントがグラフを読み・組み立て�
 | `add_node` | ノードを作る（型は `Scene` / `State` / `Event` / `Container` / `Exit` / `Note` / `Entry` など）。親のコンテナ・位置・タイトル・イベント名・シーン・本文を指定できる |
 | `update_node` | タイトル・イベント名・シーン・説明・本文・位置・トリガーと条件を変える。組み込み以外のノード型（Dialogue など）の値は `fields` |
 | `remove_node` | ノードを消す（コンテナなら中身ごと） |
-| `connect` / `disconnect` | エッジを足す・消す（ポートを省略すると `out` → `in`。コンテナの出力は出口の名前でも指せる） |
+| `connect` / `disconnect` | エッジを足す・消す（ポートを省略すると `out` → `in`。コンテナの出力は出口の名前でも指せる）。足したエッジはそのノードの遷移の最後に付く（条件の無い Event は最後に繋ぐ） |
 | `group_into_container` | 選んだノードをコンテナにまとめる |
 | `add_parameter` | Blackboard にパラメータを足す |
 | `validate_graph` | 問題の一覧（エディタの問題一覧と同じ） |
 | `open_graph` | グラフをエディタのウィンドウで開く |
-| `get_runtime_state` | Play 中、Runner の今いるノード・場所・起こせる操作・パラメータの値 |
+| `get_runtime_state` | Play 中、Runner の今いるノード・場所・起こせる操作・パラメータの値・セーブから入ったか（`enteredFromSave`） |
 | `send_event` | Play 中、イベントを Raise（または Advance）する |
 
 - 変更はエディタと同じ規則で行われ、1 回の呼び出しが 1 回の Undo になり、終わったらアセットを保存する
