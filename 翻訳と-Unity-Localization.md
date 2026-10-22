@@ -26,7 +26,7 @@
 3. String Reference の **Local Variables** の「+」から **Graph Parameters** を足し、名前を `graph`、Graph にグラフを入れる
 
 これで、そのグラフを実行中の Graph Runner の値が出て、値が変わるたびに出し直される。Runner が動く前（エディタのプレビューを含む）は、グラフの初期値が出る。
-Runner が止まっても、ほかの Runner が始まるまでは最後の値のまま（結果の画面など。Graph Parameter Text と同じ）。
+Runner が止まっても、また Runner が始まるまでは最後の値のまま（結果の画面など。Graph Parameter Text と同じ）。リトライで同じ Runner をもう一度始めたときも、初期値に出し直される。
 Graph を空にすると、実行中のどれかのグラフの値を出す。
 
 UI Toolkit では、UI Builder で Label の text に Localized String のバインディングを足し、同じく Local Variables に Graph Parameters を足す。
